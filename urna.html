@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Urna Eletrônica </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="urna" role="application" aria-label="Urna eletrônica">
+    <div class="visor">
+      <h1>URNA ELETRÔNICA  </h1>
+      <div class="info"> <strong></strong></div>
+
+      <div class="display">
+        <div class="linha">
+          <div class="label">Escolha</div>
+          <div class="numero" id="displayNumero">---</div>
+        </div>
+        <div class="linha">
+          <div class="label">Cargo</div>
+          <div class="candInfo" id="infoCargo">Prefeito</div>
+        </div>
+        <div class="linha">
+          <div class="label">Candidato</div>
+          <div class="candInfo" id="infoCandidato">Aguardando voto...</div>
+        </div>
+      </div>
+
+      <div class="teclado" id="teclado">
+        <button data-key="1">1</button>
+        <button data-key="2">2</button>
+        <button data-key="3">3</button>
+        <button data-key="4">4</button>
+        <button data-key="5">5</button>
+        <button data-key="6">6</button>
+        <button data-key="7">7</button>
+        <button data-key="8">8</button>
+        <button data-key="9">9</button>
+        <button data-key="0">0</button>
+        <button id="btnBranco">BRANCO</button>
+        <button id="btnCorrige">CORRIGE</button>
+      </div>
+
+      <div class="acoes">
+        <button class="btn-green" id="btnConfirma">CONFIRMAR VOTO</button>
+        <button class="btn-yellow" id="btnNulo">NULO</button>
+      </div>
+    </div>
+
+    <div class="painel-direita">
+      <div class="controls">
+        <input type="password" id="senha" placeholder="Digite a senha" aria-label="senha" />
+        <button id="btnIniciar">Iniciar</button>
+        <button id="btnEncerrar" disabled>Encerrar</button>
+      </div>
+
+      <div class="lista-candidatos">
+        <h3>Candidatos cadastrados</h3>
+        <table>
+          <thead><tr><th>Prefeito</th><th>Número</th></tr></thead>
+          <tbody>
+            <tr><td>Herbert</td><td>90</td></tr>
+            <tr><td>Ribeiro</td><td>95</td></tr>
+          </tbody>
+        </table>
+
+        <table style="margin-top:8px">
+          <thead><tr><th>Vereador</th><th>Número</th></tr></thead>
+          <tbody>
+            <tr><td>Barone</td><td>90000</td></tr>
+            <tr><td>Bidu</td><td>90999</td></tr>
+            <tr><td>Monteiro</td><td>95000</td></tr>
+            <tr><td>João Fera</td><td>95999</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div>
+        <h3>Resultado Parcial / Final</h3>
+        <div id="resumo" class="rodape">Nenhuma votação registrada.</div>
+      </div>
+
+      <div style="margin-top:auto;">
+        <small>Instruções: digite o número do candidato e CONFIRMAR. Use BRANCO ou NULO quando desejar. Aperte Encerrar para finalizar a votação e ver os resultados.</small>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalResultados" class="overlay" style="display:none">
+    <div class="modal">
+      <h2>Resultados da Votação</h2>
+      <div id="resultadoTable"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+        <button id="fecharModal">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

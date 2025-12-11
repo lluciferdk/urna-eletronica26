@@ -1,0 +1,144 @@
+:root{--bg:#0b2545;--panel:#e9eef6;--accent:#1b75bb}
+
+body{
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+  margin:0;
+  background:linear-gradient(180deg,var(--bg),#03213a);
+  color:#07203a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+}
+
+.urna{
+  width:920px;
+  max-width:95%;
+  background:var(--panel);
+  border-radius:12px;
+  box-shadow:0 12px 30px rgba(2,10,30,0.45);
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:420px 1fr;
+}
+
+.visor{
+  background:linear-gradient(180deg,#0f3b6a,#08304f);
+  color:#fff;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.display{
+  flex:1;
+  background:#071a30;
+  border-radius:8px;
+  padding:10px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:8px;
+}
+
+.label{min-width:120px;color:#9fcbe9}
+
+.numero{
+  background:#021223;
+  padding:14px;
+  border-radius:6px;
+  font-size:22px;
+  letter-spacing:6px;
+  width:180px;
+  text-align:center;
+}
+
+.candInfo{
+  background:rgba(255,255,255,0.06);
+  padding:10px;
+  border-radius:6px;
+}
+
+.teclado{
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+.teclado button{
+  padding:14px;
+  border-radius:8px;
+  border:0;
+  background:#e6eef8;
+  font-weight:700;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.acoes{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:20px;
+}
+
+.acoes button{
+  padding:12px;
+  border-radius:8px;
+  border:0;
+  cursor:pointer;
+}
+
+.btn-green{background:#1aa05d;color:#fff}
+.btn-red{background:#d64545;color:#fff}
+.btn-yellow{background:#f2b705}
+
+.painel-direita{
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.controls{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.controls input[type=password]{
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.lista-candidatos{
+  background:#fff;
+  border-radius:8px;
+  padding:12px;
+  box-shadow:0 6px 20px rgba(2,10,30,0.08);
+}
+
+table{width:100%;border-collapse:collapse}
+th,td{padding:6px;text-align:left;border-bottom:1px solid #eee}
+
+.rodape{font-size:13px;color:#444}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(2,10,30,0.6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.modal{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  max-width:420px;
+  width:100%;
+}
